@@ -1,0 +1,43 @@
+{
+  "niche": "interior-residential",
+  "tone": "sophisticated, trustworthy, modern",
+  "tagline": "Design spaces that elevate your lifestyle",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#F59E0B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Syne",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SC",
+  "services": [
+    {
+      "name": "Residential Design",
+      "short": "Full home makeovers tailored to your personal style.",
+      "benefit": "Transform your house into a dream home that reflects your personality."
+    },
+    {
+      "name": "Space Planning",
+      "short": "Optimizing layout for flow and functionality.",
+      "benefit": "Maximize every square foot for comfort and ease of living."
+    },
+    {
+      "name": "3D Visualization",
+      "short": "Realistic renderings before construction begins.",
+      "benefit": "See your future space clearly and make confident decisions."
+    },
+    {
+      "name": "Material Selection",
+      "short": "Curated palettes of finishes and furnishings.",
+      "benefit": "Access to premium materials that ensure lasting quality."
+    },
+    {
+      "name": "Project Management",
+      "short": "End-to-end coordination from concept to completion.",
+      "benefit": "Stress-free execution with timelines and budgets kept on track."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

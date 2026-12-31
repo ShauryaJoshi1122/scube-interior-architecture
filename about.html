@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Scube Interior & Architecture</title>
+  <meta name="description" content="Learn about Scube Interior & Architecture. Discover our story, mission, and team dedicated to designing spaces that elevate your lifestyle.">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="About Us | Scube Interior & Architecture">
+  <meta property="og:description" content="Learn about Scube Interior & Architecture. Discover our story, mission, and team dedicated to designing spaces that elevate your lifestyle.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://scubeinterior.com/about.html">
+  <meta property="og:site_name" content="Scube Interior & Architecture">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Syne', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+        </svg>
+        <span class="text-xl font-semibold tracking-tight">Scube Interior & Architecture</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-primary font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-full after:h-1 after:bg-primary after:rounded after:-inset-0 after:transition-opacity">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary font-medium rounded-full hover:bg-secondary hover:text-white transition-all">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-white font-medium rounded-full hover:bg-opacity-90 transition-all">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M17 21v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v2a2 2 0 0 1-2 2H1a2 2 0 0 1-2-2v-2"/>
+            <polyline points="17 11 23 11 23 8"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-md transform translate-x-full transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <button id="mobileMenuBtn" class="absolute top-6 left-6 text-slate-600 hover:text-primary transition-colors" aria-label="Close menu">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-6">
+        <a href="index.html" class="text-lg font-medium text-slate-700 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-lg font-medium text-slate-700 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-lg font-medium text-slate-700 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-lg font-medium text-slate-700 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-lg font-medium text-slate-700 hover:text-primary transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto flex flex-col gap-4">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary rounded-full hover:bg-secondary hover:text-white transition-all">
+          Call Now
+        </a>
+        <a href="https://wa.me/919825414863" class="inline-flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700 transition-all">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main class="pt-20 pb-32 max-w-7xl mx-auto px-6">
+
+    <!-- ========================= HERO BANNER ========================= -->
+    <section class="relative pt-32 pb-24 md:pt-48 md:pb-32">
+      <div class="absolute inset-0">
+        <!-- Background accent stripe -->
+        <div class="absolute top-0 left-0 right-0 h-96 md:h-[480px] bg-secondary/10"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl">
+        <div class="text-center">
+          <p class="inline-block px-3 py-1 text-xs font-medium uppercase tracking-wider secondary uppercase mb-6">Scube Interior & Architecture</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight primary mb-4">
+            Design Spaces That Elevate Your Lifestyle
+          </h1>
+          <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8">
+            We craft residential interiors that blend sophistication with functionality, turning houses into dream homes.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="services.html" class="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-white font-medium rounded-full hover:bg-opacity-90 transition-all">
+              Explore Our Services
+            </a>
+            <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 border border-secondary text-secondary font-medium rounded-full hover:bg-secondary hover:text-white transition-all">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= BUSINESS STORY ========================= -->
+    <section class="py-24 md:py-32 bg-surface">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-12">
+          <p class="text-xs font-medium uppercase tracking-wider secondary mb-4">Our Story</p>
+          <h2 class="text-3xl md:text-4xl font-bold leading-tight tracking-tight primary mb-4">Sophisticated Design, Rooted in Trust</h2>
+          <p class="text-slate-600 leading-relaxed">
+            At Scube Interior & Architecture, we believe that great design elevates everyday living. Born from a passion for creating spaces that reflect personal style while honoring functionality, our journey began with a simple mission: to transform houses into dream homes where every detail matters. From concept to completion, we partner with you every step of the way, ensuring your vision becomes a reality with elegance and ease.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <p class="text-xs font-medium uppercase tracking-wider secondary mb-3">Customer-First Approach</p>
+            <ul class="list-disc list-inside space-y-3 text-slate-600">
+              <li>Personalized design solutions tailored to your unique lifestyle</li>
+              <li>Transparent communication and honest guidance throughout the journey</li>
+              <li>Dedicated support from initial concept to final reveal</li>
+              <li>Commitment to delivering spaces that exceed expectations</li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-xs font-medium uppercase tracking-wider secondary mb-3">Our Niche</p>
+            <ul class="list-disc list-inside space-y-3 text-slate-600">
+              <li>Residential interior design with a sophisticated, trustworthy, and modern tone</li>
+              <li>Specialized in full home makeovers and space optimization</li>
+              <li>Focused on creating interiors that reflect your personal style</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= STANDARDS GRID ========================= -->
+    <section class="py-24 md:py-32">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <p class="text-xs font-medium uppercase tracking-wider secondary mb-4">Quality & Craftsmanship</p>
+          <h2 class="text-3xl md:text-4xl font-bold leading-tight tracking-tight primary mb-4">Standards That Speak Volumes</h2>
+          <p class="text-slate-600 max-w-2xl mx-auto">We uphold the highest standards of quality, ensuring every project reflects our dedication to excellence.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              </div>
+            </article>
+            <h3 class="text-xl font-medium primary mb-2">Residential Design</h3>
+            <p class="text-slate-500 text-sm">Full home makeovers tailored to your personal style.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </div>
+            </article>
+            <h3 class="text-xl font-medium primary mb-2">Space Planning</h3>
+            <p class="text-slate-500 text-sm">Optimizing layout for flow and functionality.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M16 12a4 4 0 0 1-8 0"/>
+              </div>
+            </article>
+            <h3 class="text-xl font-medium primary mb-2">3D Visualization</h3>
+            <p class="text-slate-500 text-sm">Realistic renderings before construction begins.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </div>
+            </article>
+            <h3 class="text-xl font-medium primary mb-2">Material Selection</h3>
+            <p class="text-slate-500 text-sm">Curated palettes of finishes and furnishings.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="group border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-6 w-6 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 5H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m0 14h2a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2m2 4H7m2 4h2m4-6h2m-6 12H3m6-4h2m4 6v-2a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2m0-16v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2m6 12h2m-4-6h2m4-6v2a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2"/>
+              </div>
+            </article>
+            <h3 class="text-xl font-medium primary mb-2">Project Management</h3>
+            <p class="text-slate-500 text-sm">End-to-end coordination from concept to completion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TEAM & FACILITY ========================= -->
+    <section class="py-24 md:py-32 bg-surface">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <p class="text-xs font-medium uppercase tracking-wider secondary mb-4">Team & Facility</p>
+          <h2 class="text-3xl md:text-4xl font-bold leading-tight tracking-tight primary mb-4">Collaborative Expertise</h2>
+          <p class="text-slate-600 max-w-2xl mx-auto">Our team operates with precision and care, supported by a facility designed for creative excellence.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Team Card 1 -->
+          <article class="border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-7 w-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M17 21v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v2a2 2 0 0 1-2 2H1a2 2 0 0 1-2-2v-2"/>
+                <polyline points="17 11 23 11 23 8"/>
+              </div>
+            </div>
+            <h3 class="text-xl font-medium primary mb-2">Lead Specialist</h3>
+            <p class="text-slate-500 text-sm">Overseeing design excellence and client vision alignment.</p>
+          </article>
+
+          <!-- Team Card 2 -->
+          <article class="border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-7 w-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="6" width="20" height="14" rx="2" ry="2"/>
+                <path d="M6 18l8-4 8 4m-8 4l-8-4"/>
+              </div>
+            </div>
+            <h3 class="text-xl font-medium primary mb-2">Client Care Team</h3>
+            <p class="text-slate-500 text-sm">Ensuring seamless communication and personalized service.</p>
+          </article>
+
+          <!-- Team Card 3 -->
+          <article class="border rounded-2xl p-6 bg-white hover:shadow-lg transition-shadow">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-secondary/10 transition-colors">
+              <svg class="h-7 w-7 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </div>
+            </div>
+            <h3 class="text-xl font-medium primary mb-2">Operations</h3>
+            <p class="text-slate-500 text-sm">Coordinating projects from concept to completion with precision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CTA SECTION ========================= -->
+    <section class="py-24 md:py-32 bg-primary text-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-xs font-medium uppercase tracking-wider secondary mb-4">Ready to Transform Your Space?</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Let's Build Something Extraordinary Together</h2>
+        <p class="text-opacity-90 mb-8 max-w-2xl mx-auto">Get in touch to schedule a consultation and discover how we can bring your dream home to life.</p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-white text-primary font-medium rounded-full hover:bg-opacity-90 transition-all">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+            </svg>
+            Contact Us
+          </a>
+          <a href="https://wa.me/919825414863" class="inline-flex items-center gap-2 px-8 py-3 bg-white text-primary font-medium rounded-full hover:bg-opacity-90 transition-all">
+            <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+            </svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= IDENTICAL FOOTER ========================= -->
+  <footer class="bg-primary text-white border-t border-secondary/20">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="col-span-1 md:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="h-8 w-8 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            <span class="text-xl font-semibold">Scube Interior & Architecture</span>
+          </div>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Design spaces that elevate your lifestyle. We craft residential interiors that blend sophistication with functionality.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="col-span-2 md:col-span-3">
+          <h3 class="text-sm font-medium uppercase tracking-wider secondary mb-4">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-slate-300 hover:text-white transition-colors">About</a></li>
+            <li><a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="text-slate-300 hover:text-white transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact -->
+        <div class="col-span-2 md:col-span-2">
+          <h3 class="text-sm font-medium uppercase tracking-wider secondary mb-4">Contact</h3>
+          <address class="space-y-3 text-slate-300 text-sm">
+            <p>401,402, Sundaram Square, opposite hills nursery school, Nanpura, Surat, Gujarat 395001</p>
+            <p>Phone: 098254 14863</p>
+            <p>Mon - Sat: By Appointment</p>
+          </address>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-secondary/20 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-sm">2024 Scube Interior & Architecture. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="https://wa.me/919825414863" class="text-slate-400 hover:text-white transition-colors" target="_blank" rel="noopener">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.contains('translate-x-0');
+      if (isOpen) {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      } else {
+        mobileDrawer.classList.remove('translate-x-full');
+        mobileDrawer.classList.add('translate-x-0');
+      }
+    });
+
+    // Close mobile menu on nav link click
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      });
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Reveal all sections on load
+    document.querySelectorAll('section').forEach(section => {
+      section.style.opacity = '1';
+      section.style.transform = 'translateY(0)';
+      section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(section);
+    });
+  </script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919825414863" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-green-600 text-white p-3 rounded-full hover:bg-green-700 transition-all shadow-lg shadow-slate-900/5" target="_blank" rel="noopener">
+    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+      <polyline points="15 3 21 3 21 9"/>
+    </svg>
+    WhatsApp
+  </a>
+
+</body>
+</html>

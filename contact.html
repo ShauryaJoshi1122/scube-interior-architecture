@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Scube Interior & Architecture</title>
+  <meta name="description" content="Contact Scube Interior & Architecture for residential design, space planning, 3D visualization, material selection, and project management. Book a consultation or call 098254 14863.">
+  <meta property="og:title" content="Contact & Booking | Scube Interior & Architecture">
+  <meta property="og:description" content="Contact Scube Interior & Architecture for residential design, space planning, 3D visualization, material selection, and project management. Book a consultation or call 098254 14863.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://scubeinterior.com/contact.html">
+  <meta property="og:image" content="https://scubeinterior.com/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Syne', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================== STICKY HEADER ========================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <button aria-label="Open mobile menu" id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors" style="width: 44px; height: 44px;">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="index.html" class="text-primary font-medium transition-colors hover:text-accent">Home</a>
+          <a href="about.html" class="text-slate-600 font-medium transition-colors hover:text-accent">About</a>
+          <a href="services.html" class="text-slate-600 font-medium transition-colors hover:text-accent">Services</a>
+          <a href="reviews.html" class="text-slate-600 font-medium transition-colors hover:text-accent">Reviews</a>
+          <a href="contact.html" class="text-accent font-medium">Contact</a>
+        </div>
+      </div>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:098254 14863" class="relative inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-red-500">
+          Call Now
+          <span class="absolute -bottom-0.5 -left-0 w-full h-0.5 bg-accent"></span>
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full border border-primary bg-primary px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-primary/90">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================== MOBILE DRAWER ========================== -->
+  <div id="mobileDrawer" class="fixed inset-0 top-20 left-0 right-0 z-40 bg-white transform translate-x-full md:translate-x-0 transition-transform duration-300 ease-out" aria-hidden="true">
+    <div class="p-6 pt-8">
+      <button aria-label="Close mobile menu" id="mobileCloseBtn" class="absolute top-6 right-6 text-slate-600 hover:text-primary transition-colors" style="width: 40px; height: 40px;">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <nav class="space-y-6">
+        <a href="index.html" class="block text-lg font-medium text-primary hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="block text-lg font-medium text-slate-600 hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="block text-lg font-medium text-accent hover:text-primary transition-colors">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-100">
+        <p class="text-sm text-slate-500">Scube Interior & Architecture</p>
+        <a href="tel:098254 14863" class="block mt-2 text-accent font-medium hover:underline">Call Now: 098254 14863</a>
+        <a href="https://wa.me/919825414863" class="block mt-1 text-secondary font-medium hover:underline">WhatsApp: 919825414863</a>
+        <p class="mt-3 text-xs text-slate-500">Mon - Sat: By Appointment</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================== HERO SECTION ========================== -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="mb-4 text-sm font-medium text-slate-500 uppercase tracking-wider">Get in Touch</p>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-primary">Contact &amp; Booking</h1>
+          <p class="mt-4 text-lg text-slate-600 leading-relaxed">Have a project in mind? Get in touch to discuss your residential interior design needs. I'll respond within 24 hours.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="tel:098254 14863" class="inline-flex items-center rounded-full border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-white transition-colors">
+              <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.69.9L15 9.8a2 2 0 011.28 1.52H20a2 2 0 012 2v4a2 2 0 01-2 2h-3.32a2 2 0 01-1.69-.9L7 15.2a2 2 0 01.91-1.9l5-6A2 2 0 013 5z"/></svg>
+              Call Now
+            </a>
+            <a href="https://wa.me/919825414863" class="inline-flex items-center rounded-full border border-secondary bg-secondary/10 px-4 py-2.5 text-sm font-medium text-secondary transition-colors hover:bg-secondary/20">
+              <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm0 0v2m0-12v2m0 3a4 4 0 00-4 4 4 4 0 004 4 4 4 0 00-4-4 4 4 0 00-4 4z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:order-2">
+          <div class="rounded-2xl bg-slate-50 p-6 md:p-8 shadow-lg shadow-slate-900/5">
+            <h2 class="text-xl font-bold text-primary mb-4">Quick Contact</h2>
+            <p class="text-slate-600 mb-6">Reach me directly:</p>
+            <div class="space-y-3">
+              <p class="flex items-center gap-3 text-slate-600">
+                <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.69.9L15 9.8a2 2 0 011.28 1.52H20a2 2 0 012 2v4a2 2 0 01-2 2h-3.32a2 2 0 01-1.69-.9L7 15.2a2 2 0 01.91-1.9l5-6A2 2 0 013 5z"/></svg>
+                <span>098254 14863</span>
+              </p>
+              <p class="flex items-center gap-3 text-slate-600">
+                <svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm0 0v2m0-12v2m0 3a4 4 0 00-4 4 4 4 0 004 4 4 4 0 00-4-4 4 4 0 00-4 4z"/></svg>
+                <span>919825414863</span>
+              </p>
+              <p class="flex items-center gap-3 text-slate-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span>401,402, Sundaram Square, opposite hills nursery school, Nanpura, Surat, Gujarat 395001</span>
+              </p>
+              <p class="flex items-center gap-3 text-slate-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm0 0v2m0-12v2m0 3a4 4 0 00-4 4 4 4 0 004 4 4 4 0 00-4-4 4 4 0 00-4 4z"/></svg>
+                <span>Mon - Sat: By Appointment</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== MAP SECTION ========================== -->
+  <section class="bg-surface py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5">
+        <!-- Google Maps Embed -->
+        <iframe
+          class="w-full h-[450] md:h-[550]"
+          src="https://maps.google.com/maps?q=Scube%20Interior%20%26%20Architecture%20401%2C402%2C%20Sundaram%20Square%2C%20opposite%20hills%20nursery%20school%2C%20Nanpura%2C%20Surat%2C%20Gujarat%20395001&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <!-- Map Content Overlay -->
+        <div class="p-6 md:p-8">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <h2 class="text-2xl font-bold text-primary mb-2">Scube Interior & Architecture</h2>
+              <p class="text-slate-600">401,402, Sundaram Square, opposite hills nursery school, Nanpura, Surat, Gujarat 395001</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <a href="https://www.google.com/maps/place/Scube+Interior+%26+Architecture/data=!4m7!3m6!1s0x3be04f0676e25801:0x3963658e5d975eda!8m2!3d21.1900452!4d72.8136553!16s%2Fg%2F11j4fkj6f8!19sChIJAVjidgZP4DsR2l6XXY5lYzk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-full border border-secondary bg-secondary/10 px-4 py-2.5 text-sm font-medium text-secondary hover:bg-secondary/20 transition-colors">
+                Open in Google Maps
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6L8 4m2 4l4 4m5-9l-4 4m0 0l-4 4m4-4l-4-4m4 4l4-4"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== BOOKING FORM SECTION ========================== -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Left: Services Summary -->
+        <div>
+          <h2 class="text-2xl font-bold text-primary mb-6">Our Services</h2>
+          <p class="text-slate-600 mb-6">Select the service you're interested in:</p>
+          <div class="space-y-3">
+            <!-- Services will be populated by JS, but we pre-render for SEO -->
+            <div class="p-4 rounded-xl bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer select-none" data-service="Residential Design">
+              <h3 class="font-medium text-primary">Residential Design</h3>
+              <p class="text-sm text-slate-500">Full home makeovers tailored to your personal style.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer select-none" data-service="Space Planning">
+              <h3 class="font-medium text-primary">Space Planning</h3>
+              <p class="text-sm text-slate-500">Optimizing layout for flow and functionality.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer select-none" data-service="3D Visualization">
+              <h3 class="font-medium text-primary">3D Visualization</h3>
+              <p class="text-sm text-slate-500">Realistic renderings before construction begins.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer select-none" data-service="Material Selection">
+              <h3 class="font-medium text-primary">Material Selection</h3>
+              <p class="text-sm text-slate-500">Curated palettes of finishes and furnishings.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer select-none" data-service="Project Management">
+              <h3 class="font-medium text-primary">Project Management</h3>
+              <p class="text-sm text-slate-500">End-to-end coordination from concept to completion.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Booking Form -->
+        <div>
+          <h2 class="text-2xl font-bold text-primary mb-6">Book a Consultation</h2>
+          <p class="text-slate-600 mb-6">Let's discuss your project vision.</p>
+          
+          <form id="bookingForm" novalidate>
+            <div class="space-y-4">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-slate-700 mb-2">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required 
+                       class="w-full rounded-xl border border-slate-200 px-4 py-3 shadow-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                       placeholder="John Doe">
+              </div>
+              
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required
+                       class="w-full rounded-xl border border-slate-200 px-4 py-3 shadow-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                       placeholder="098254 14863"
+                       maxlength="20">
+              </div>
+              
+              <div>
+                <label for="service" class="block text-sm font-medium text-slate-700 mb-2">Service</label>
+                <select id="service" name="service" required
+                        class="w-full rounded-xl border border-slate-200 px-4 py-3 shadow-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Residential Design">Residential Design</option>
+                  <option value="Space Planning">Space Planning</option>
+                  <option value="3D Visualization">3D Visualization</option>
+                  <option value="Material Selection">Material Selection</option>
+                  <option value="Project Management">Project Management</option>
+                </select>
+              </div>
+              
+              <div>
+                <label for="preferredDate" class="block text-sm font-medium text-slate-700 mb-2">Preferred Date &amp; Time</label>
+                <input type="datetime-local" id="preferredDate" name="preferredDate"
+                       class="w-full rounded-xl border border-slate-200 px-4 py-3 shadow-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+              </div>
+              
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
+                <textarea id="message" name="message" rows="3"
+                          class="w-full rounded-xl border border-slate-200 px-4 py-3 shadow-sm focus:ring-2 focus:ring-primary focus:border-transparent resize-none transition-colors"
+                          placeholder="Tell me about your project..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit"
+                    class="w-full rounded-2xl bg-primary py-3 px-6 font-medium text-white hover:bg-red-500 transition-colors shadow-lg shadow-slate-900/5">
+              Send Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== CONFIRMATION MODAL ========================== -->
+  <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-lg shadow-slate-900/5 transform scale-95 opacity-0 transition-all duration-300" role="dialog" aria-modal="true">
+      <svg class="w-12 h-12 mx-auto mb-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+      </svg>
+      <h3 class="text-2xl font-bold text-primary mb-2">Message Sent!</h3>
+      <p class="text-slate-600 mb-6">Thank you for reaching out. I'll review your inquiry and get back to you within 24 hours.</p>
+      <button id="closeModalBtn"
+              class="w-full rounded-2xl bg-primary py-2.5 px-6 font-medium text-white hover:bg-red-500 transition-colors">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================== FLOATING WHATSAPP BUTTON ========================== -->
+  <a href="https://wa.me/919825414863" target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-secondary p-3 shadow-lg shadow-slate-900/5 hover:bg-red-500 transition-colors"
+     aria-label="WhatsApp Scube Interior & Architecture">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v3a2 2 0 002 2h3m-9-3v-3a2 2 0 00-2-2h-3m-5 0a2 2 0 01-2-2h-3m5 0a2 2 0 012 2h3m-3-3v3a2 2 0 002-2h3m-9-3v3a2 2 0 002 2h3m-5.66 8.25a2.25 2.25 0 01-.53 1.07l-.28.75a1.56 1.56 0 01-.3 1.39l.65 3.87a1.51 1.51 0 01-.14.8l-.48.31a1.56 1.56 0 01-.79.36l-.55-2.03a1.56 1.56 0 01-.53-1.07l-.28-.75a1.51 1.51 0 01-.14-.8l.65-3.87a1.51 1.51 0 01.14-.8l.48-.31a1.56 1.56 0 01.79-.36l.55 2.03z"/>
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+    </svg>
+    Chat on WhatsApp
+  </a>
+
+  <!-- ========================== FOOTER ========================== -->
+  <footer class="bg-primary/5 border-t border-slate-200/50 py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+        <!-- Brand -->
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <!-- Inline SVG Brand Mark -->
+            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.69.9L15 9.8a2 2 0 011.28 1.52H20a2 2 0 012 2v4a2 2 0 01-2 2h-3.32a2 2 0 01-1.69-.9L7 15.2a2 2 0 01.91-1.9l5-6A2 2 0 013 5z"/>
+            </svg>
+            <span class="text-xl font-bold text-primary">Scube Interior & Architecture</span>
+          </div>
+          <p class="text-slate-400 text-sm">Transforming houses into dream homes with sophisticated, trustworthy, modern interior design.</p>
+          <p class="mt-3 text-slate-400 text-xs">Design spaces that elevate your lifestyle</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-sm font-medium text-slate-200 uppercase tracking-wider mb-4">Quick Links</h3>
+          <nav>
+            <ul class="space-y-3">
+              <li><a href="index.html" class="text-slate-300 hover:text-primary transition-colors">Home</a></li>
+              <li><a href="about.html" class="text-slate-300 hover:text-primary transition-colors">About</a></li>
+              <li><a href="services.html" class="text-slate-300 hover:text-primary transition-colors">Services</a></li>
+              <li><a href="reviews.html" class="text-slate-300 hover:text-primary transition-colors">Reviews</a></li>
+              <li><a href="contact.html" class="text-slate-300 hover:text-primary transition-colors">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Address & Contact -->
+        <div>
+          <h3 class="text-sm font-medium text-slate-200 uppercase tracking-wider mb-4">Contact</h3>
+          <p class="text-slate-300 text-sm mb-2 flex items-center gap-2">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.69.9L15 9.8a2 2 0 011.28 1.52H20a2 2 0 012 2v4a2 2 0 01-2 2h-3.32a2 2 0 01-1.69-.9L7 15.2a2 2 0 01.91-1.9l5-6A2 2 0 013 5z"/>
+            </svg>
+            401,402, Sundaram Square, opposite hills nursery school, Nanpura, Surat, Gujarat 395001
+          </p>
+          <p class="text-slate-300 text-sm mb-2 flex items-center gap-2">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm0 0v2m0-12v2m0 3a4 4 0 00-4 4 4 4 0 004 4 4 4 0 00-4-4 4 4 0 00-4 4z"/>
+            </svg>
+            098254 14863
+          </p>
+          <p class="text-slate-300 text-sm mb-2 flex items-center gap-2">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            Mon - Sat: By Appointment
+          </p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-8 pt-8 border-t border-slate-200/10 text-center text-slate-400 text-xs">
+        <p>&copy; 2024 Scube Interior & Architecture. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================== VANILLA JS ========================== -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    function openMobileMenu() {
+      mobileDrawer.classList.remove('-translate-x-full');
+      mobileDrawer.classList.add('translate-x-0');
+      mobileDrawer.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      mobileDrawer.classList.add('-translate-x-full');
+      mobileDrawer.classList.remove('translate-x-0');
+      mobileDrawer.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', openMobileMenu);
+    }
+    if (mobileCloseBtn) {
+      mobileCloseBtn.addEventListener('click', closeMobileMenu);
+    }
+
+    // Close mobile menu on link click
+    const mobileNavLinks = mobileDrawer.querySelectorAll('nav a');
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Booking form submission
+    const bookingForm = document.getElementById('bookingForm');
+    const confirmationModal = document.getElementById('confirmationModal');
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const service = document.getElementById('service').value;
+        const preferredDate = document.getElementById('preferredDate').value;
+        const message = document.getElementById('message').value.trim();
+
+        // Build confirmation content
+        let confirmationText = `Thank you ${fullName}, your inquiry has been received.`;
+        confirmationText += `\n\nService: ${service || 'Not specified'}`;
+        if (preferredDate) {
+          confirmationText += `\nPreferred Date/Time: ${new Date(preferredDate).toLocaleString()}`;
+        }
+        if (message) {
+          confirmationText += `\n\nMessage: ${message}`;
+        }
+        confirmationText += `\n\nI will respond within 24 hours.`;
+
+        // Show confirmation modal
+        confirmationModal.querySelector('div').innerHTML = `
+          <svg class="w-12 h-12 mx-auto mb-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+          </svg>
+          <h3 class="text-2xl font-bold text-primary mb-2">Message Sent!</h3>
+          <p class="text-slate-600 mb-6">${confirmationText}</p>
+          <button id="closeModalBtn" class="w-full rounded-2xl bg-primary py-2.5 px-6 font-medium text-white hover:bg-red-500 transition-colors">Close</button>
+        `;
+
+        confirmationModal.classList.remove('hidden');
+        setTimeout(() => {
+          confirmationModal.querySelector('.transform').classList.remove('scale-95', 'opacity-0');
+          confirmationModal.querySelector('.transform').classList.add('scale-100', 'opacity-100');
+        }, 10);
+
+        // Add close handler
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        if (closeModalBtn) {
+          closeModalBtn.addEventListener('click', function() {
+            confirmationModal.querySelector('.transform').classList.add('scale-95', 'opacity-0');
+            confirmationModal.classList.add('hidden');
+          });
+        }
+      });
+    }
+
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    revealElements.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+
+    // Ensure elements visible if already in viewport on load
+    document.addEventListener('DOMContentLoaded', () => {
+      revealElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom >= 0) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
